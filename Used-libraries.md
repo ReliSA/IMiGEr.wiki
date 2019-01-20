@@ -33,3 +33,13 @@ In this document are lists of used libraries and applications distributed by the
 MySQL open source software is provided under the GPL License  with [Oracle FOSS license exception](https://www.mysql.com/about/legal/licensing/foss-exception/). OEMs, ISVs and VARs can purchase commercial licenses.
 * MySQL (database)
 * mysql-connector-java
+
+# Used libraries on frontend
+
+## MIT
+
+* `ajv`
+* `html-tags`
+* `save-svg-as-png`
+* `spin.js`
+* `svg-tags`
