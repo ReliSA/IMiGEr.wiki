@@ -26,7 +26,7 @@ In this document are lists of used libraries and applications distributed by the
 * junit-jupiter-api
 	
 ## JSON
-* org.json _(this library will be removed in future)_
+* ~~org.json~~ _(removed dependency in commit [a3db68f](https://github.com/ReliSA/IMiGEr/commit/455af7b1dbeac6483e7d17b64c9f9f4cdfa2e44c))_
 	
 ## GPL only
 
