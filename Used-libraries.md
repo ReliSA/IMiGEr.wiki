@@ -1,5 +1,4 @@
-# Used libraries on backend
-In this document are lists of used libraries and applications distributed by their license.
+# Used libraries
 
 [[Used libraries backend]]
 
