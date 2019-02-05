@@ -6,13 +6,13 @@ In this document are lists of used libraries and applications distributed by the
 * maven
 * org.springframework.security
 * commons-fileupload
-* commons-io
 * selenium-java
 * com.google.code.gson
-* net.sf.json-lib
 * tomcat7-maven-plugin
 * maven-war-plugin
-* Tomcat (container)	
+* Tomcat (container)
+* ~~net.sf.json-lib~~ _(removed dependency in commit [ba1fdf2](https://github.com/ReliSA/IMiGEr/commit/ba1fdf2ca0535030280c7adbcd589872a22715be))_
+* ~~commons-io~~ _(removed dependency in commit [ba1fdf2](https://github.com/ReliSA/IMiGEr/commit/ba1fdf2ca0535030280c7adbcd589872a22715be))_	
 
 ## CDDL-1.1	GPL-2.0
 * javax.servlet-api
@@ -25,14 +25,14 @@ In this document are lists of used libraries and applications distributed by the
 ## EPL-2.0
 * junit-jupiter-api
 	
-## JSON
-* ~~org.json~~ _(removed dependency in commit [a3db68f](https://github.com/ReliSA/IMiGEr/commit/455af7b1dbeac6483e7d17b64c9f9f4cdfa2e44c))_
-	
 ## GPL only
 
 MySQL open source software is provided under the GPL License  with [Oracle FOSS license exception](https://www.mysql.com/about/legal/licensing/foss-exception/). OEMs, ISVs and VARs can purchase commercial licenses.
 * MySQL (database)
 * mysql-connector-java
+
+## ~~JSON~~
+* ~~org.json~~ _(removed dependency in commit [a3db68f](https://github.com/ReliSA/IMiGEr/commit/455af7b1dbeac6483e7d17b64c9f9f4cdfa2e44c))_
 
 # Used libraries on frontend
 
