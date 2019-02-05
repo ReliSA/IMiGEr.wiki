@@ -1,5 +1,3 @@
-# Used libraries
-
 [[Used libraries backend]]
 
 [[Used libraries frontend]]
