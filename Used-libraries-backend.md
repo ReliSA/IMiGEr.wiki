@@ -10,6 +10,7 @@ In this document are lists of used libraries and applications distributed by the
 * com.google.code.gson
 * tomcat7-maven-plugin
 * maven-war-plugin
+* MyBatis
 * Tomcat (container)
 * ~~net.sf.json-lib~~ _(removed dependency in commit [ba1fdf2](https://github.com/ReliSA/IMiGEr/commit/ba1fdf2ca0535030280c7adbcd589872a22715be))_
 * ~~commons-io~~ _(removed dependency in commit [ba1fdf2](https://github.com/ReliSA/IMiGEr/commit/ba1fdf2ca0535030280c7adbcd589872a22715be))_	
