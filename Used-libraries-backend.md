@@ -6,6 +6,8 @@ In this document are lists of used libraries and applications distributed by the
 * maven
 * org.springframework.security
 * commons-fileupload
+* commons-validator
+* commons-lang3
 * selenium-java
 * com.google.code.gson
 * tomcat7-maven-plugin
