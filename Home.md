@@ -4,4 +4,4 @@ Welcome to the IMiGEr wiki!
 
 [RAW input format document](https://github.com/ReliSA/IMiGEr/blob/master/documents/IMiGEr/IMiGEr_raw_input_format.pdf)
 
-[[Deploy manual]]
+[[Build and Deploy manual]]
