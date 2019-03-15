@@ -49,8 +49,12 @@ This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
    ![IntelliJ application server configuration](https://github.com/ReliSA/IMiGEr/blob/ec5ec4d71f3cb89bf2a5869997d8664ca1295761/documents/wiki%20images/application_server_config.png)
 
    d. On Server tab `Open browser -> URL -> http://localhost:8080/imiger`
-   
-   e. On Deployment tab `+ button -> External Source -> Path to imiger.war`
 
-   f. On Deployment tab `Application context` = `/imiger`
+   e. On Server tab `Before launch` remove Build Goal
+
+   f. On Server tab `Before launch -> + button -> Run maven goal -> Command Line -> Install` 
+   
+   g. On Deployment tab `+ button -> External Source -> Path to imiger.war`
+
+   h. On Deployment tab `Application context` = `/imiger`
 
