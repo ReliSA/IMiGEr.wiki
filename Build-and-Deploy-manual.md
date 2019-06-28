@@ -8,6 +8,8 @@
 
 
 ## Download JS libs:
+**From commit [25902a9](https://github.com/ReliSA/IMiGEr/commit/25902a920d95e0154e84657080e500e1fa19bae5) is done automatically with `maven install`**
+
 `cd sources/imiger-core/src/main/webapp`
 
 `npm install`
