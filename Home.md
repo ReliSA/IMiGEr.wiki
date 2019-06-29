@@ -1,13 +1,19 @@
 ## Manuals
 [[Build and Deploy manual]]
 
+
+## Plugins
+[[How to create new plugin]]
+
+[[Spade plugin]]
+
+[[DOT plugin]]
+
+
 ## RAW JSON
-[Format description](https://github.com/ReliSA/IMiGEr/blob/master/documents/IMiGEr/IMiGEr_raw_input_format.pdf)
+[[Format description]]
 
-
-[JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json) _(Most up to date!)_
+[JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json) used by fronted to validate input JSON _(Most up to date!)_
 
 ## Other
 [[Used libraries]]
-
-[[DOT plugin]]
