@@ -43,7 +43,7 @@ This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
    b. Add new configuration: `+ button -> Tomcat Server -> Local`
 
    c. On Server tab `Configue` Application Server
-   ![IntelliJ application server configuration](https://github.com/ReliSA/IMiGEr/blob/ec5ec4d71f3cb89bf2a5869997d8664ca1295761/documents/wiki%20images/application_server_config.png)
+   ![IntelliJ application server configuration](https://github.com/ReliSA/IMiGEr/blob/master/documents/wiki%20data/application_server_config.png)
 
    d. On Server tab `Open browser -> URL -> http://localhost:8080/imiger`
 
