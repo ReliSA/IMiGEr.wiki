@@ -21,18 +21,13 @@
 
 This sequence creates `war` file `sources/imiger-core/target/imiger.war` which can be deployed directly to Tomcat
 
-# Initialize Database
-By default `visualization_tool` schema is required and username and password are `admin` `admin`
+# Database
+Schema with name `visualization_tool` is required to be in your database
 
-Default parameters can be changed in file: `sources/imiger-core/src/main/resources/mybatis-config.xml`
+Before run you need to create tables in `visualization_tool` schema in database with script: `sources/imiger-core/create_table.sql`
 
-Before run you need to create tables in `visualization_tool` schema with script: `sources/imiger-core/create_table.sql`
-
-# Optional Configuration
-When application is not running on localhost you need to change `APP_HOME_URL` in `sources/imiger-core/src/main/webapp/WEB-INF/web.xml`
-
-Database configuration is in  `sources/imiger-core/src/main/resources/mybatis-config.xml` where you can change:
-* schema
+Default parameters can be changed in file: `sources/imiger-core/src/main/resources/mybatis-config.xml` where are parameters:
+* driver
 * creadentials
 * database url
 
