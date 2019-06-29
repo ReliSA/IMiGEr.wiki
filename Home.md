@@ -7,7 +7,7 @@
 
 [[Spade plugin]]
 
-[[DOT plugin]]
+[[DOT plugin]] _(czech)_
 
 
 ## RAW JSON
