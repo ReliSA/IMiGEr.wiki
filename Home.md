@@ -13,7 +13,7 @@
 ## RAW JSON
 [[Format description]]
 
-[JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json) used by fronted to validate input JSON _(Most up to date!)_
+[JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json) used by fronted to validate input JSON => _Most up to date!_
 
 ## Other
 [[Used libraries]]
