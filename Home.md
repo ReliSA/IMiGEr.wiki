@@ -5,7 +5,7 @@
 ## Plugins
 [[How to create new plugin]]
 
-[[Spade plugin]]
+[[SPADe plugin]]
 
 [[DOT plugin]] _(czech)_
 
