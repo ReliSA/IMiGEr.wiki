@@ -5,6 +5,8 @@
 ## Plugins
 [[How to create new plugin]]
 
+[[Plugins architecture]]
+
 [[SPADe plugin]]
 
 [[DOT plugin]] _(czech)_
