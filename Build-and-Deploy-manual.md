@@ -33,7 +33,7 @@ Default parameters can be changed in file: `sources/imiger-core/src/main/resourc
 
 
 # Get started in IntelliJ IDEA
-This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
+This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition).
 
 1. Open `sources` directory in IntelliJ
 2. Build configuration:
@@ -54,4 +54,6 @@ This manual was written for IntelliJ IDEA 2018.3.3 (Ultimate Edition)
    g. On Deployment tab `+ button -> External Source -> Path to imiger.war`
 
    h. On Deployment tab `Application context` = `/imiger`
+   
+**!!! In IntelliJ IDEA Community Edition is helpful Smart Tomcat plugin**.
 
