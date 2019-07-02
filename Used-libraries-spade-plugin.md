@@ -10,5 +10,5 @@ In this document are lists of used libraries and applications distributed by the
 * maven
 * maven-assembly-plugin
 
-## EPL-2.0
-* junit-jupiter-api
+## EPL-1.0
+* junit
