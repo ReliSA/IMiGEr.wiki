@@ -1,3 +1,5 @@
+[[IMiGEr architecture]]
+
 ## Manuals
 [[Build and Deploy manual]]
 
