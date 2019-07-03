@@ -1,4 +1,7 @@
+
 [[IMiGEr backend architecture]]
+
+[[IMiGEr frontend architecture]]
 
 ## Manuals
 [[Build and Deploy manual]]
