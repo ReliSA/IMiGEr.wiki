@@ -53,3 +53,16 @@ This servlet expects that in session will be stored:
 * diagram_initial_elimination - Indication if initial elimination is enabled or disabled.
 
 Based on _diagram_type_ is decided which plugin convertor will be used. To plugin is send _diagram_string_. Result plus other data are save to JSON which is send as a response on this servlet. More about how plugin works is on page [[Plugins architecture]].
+
+# Diagrams
+## Visualization of uploading new diagram to application.
+When new file is uploaded to server and is successfully loaded it is saved to session and server send redirect to `/graph` URL. Servlet `ShowGraph` which handle requests of `/graph` URL, only return new HTML page. JavaScript on page
+starts loading graph and send request to `GetSessionDiagram` servlet which. Servlet get graph from session and call plugin for converting file to RAW JSON. Created JSON is send back to JavaScript which visualize it to user. Flow is illustrated in the next image.
+![Flow diagram of upload and visualize new diagram. ](https://github.com/ReliSA/IMiGEr/blob/master/documents/wiki%20data/IMiGEr-new%20diagram%20flow%20chart.png)
+
+## Base architecture view
+On next image is depict interaction between frontend, backend and plugins. 
+
+On image is added `On demand` communication which is not implemented yet. Communication should be used for sending requests to plugins. Because there is no `On demand` communication there is also missing plugin for **CRCE**. Rest of diagram responds to actual status of application.
+
+![Base IMiGEr architecture](https://github.com/ReliSA/IMiGEr/blob/master/documents/wiki%20data/IMiGEr_interaction.png)
