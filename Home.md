@@ -1,9 +1,9 @@
 ## Manuals
 [[Build and Deploy manual]]
 
+[[How to create new plugin]]
 
 ## Plugins
-[[How to create new plugin]]
 
 [[Plugins architecture]]
 
