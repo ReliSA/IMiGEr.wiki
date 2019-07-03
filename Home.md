@@ -1,7 +1,7 @@
 
 [[IMiGEr backend architecture]]
 
-[[IMiGEr frontend architecture]]
+[[IMiGEr frontend architecture (ASWI 2019 changes)]] _(czech)_
 
 ## Manuals
 [[Build and Deploy manual]]
