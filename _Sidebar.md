@@ -1,6 +1,7 @@
 **[[Home]]**
 
 [[IMiGEr backend architecture]]
+[[IMiGEr frontend architecture (ASWI 2019 changes)]]
 
 **Manuals**
 * [[Build and Deploy manual]]
