@@ -1,7 +1,7 @@
 # Introduction
 IMiGEr works only with JSON data in specific format (RAW JSON). Plugins are used for converting any data to RAW JSON which can be procesed by IMiGEr and displayed to user. 
 
-More about how IMiGEr work is in [[TODO]].
+More about how IMiGEr work is in [[IMiGEr backend architecture]].
 
 Loading of plugins is based on Java Service Provider Interface (SPI). 
 
