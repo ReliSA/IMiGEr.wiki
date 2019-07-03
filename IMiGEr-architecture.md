@@ -30,6 +30,26 @@ For database access is used MyBatis framework. In package `user.mapper` are defi
 ## Class description
 In this section will be described only the most important classes.
 
-### servlets.api.LoadGraphData
+### `servlets.ShowGraph`
+Servlet is used only for rendering `showGraph.jsp` and send it to browser. Representing main page with diagram. When page is loaded browser send automatically request to `GetDBDiagram` servlet or `GetSessionDiagram` servlet. Which server is requested is based on source of diagram. `GetDBDiagram` is used for loading diagram from database. `GetSessionDiagram` load diagram from session. To session are diagrams stored in `UploadFiles` servlet when are newly uploaded and are not in database.
 
+### `servlets.UploadFiles`
+Servlet representing page for uploading new diagrams and opening existing diagrams. Except rendering of `uploadFiles.jsp` is servlet used to load files from user. When file is successfully loaded it is saved to session for later processing (see `servlets.api.GetSessionDiagram`)
 
+### `servlets.api.GetDBDiagram`
+Returns JSON of diagram over HTTP GET request. In result are all data about digram from database.
+
+### `servlets.api.GetDBDiagramData`
+Returns only RAW JSON of digram with given id over HTTP GET request.
+
+### `servlets.api.GetPrivateDiagrams`
+Returns list of all diagrams created by logged user. List contains `id`, `name`, `created time`, `last update time`.
+
+### `servlets.api.GetSessionDiagram`
+This servlet expects that in session will be stored:
+* diagram_string - String representation of input file.
+* diagram_type - Hash code of plugins name or 'raw' for RAW JSON.
+* diagram_filename - Name of uploaded file.
+* diagram_initial_elimination - Indication if initial elimination is enabled or disabled.
+
+Based on _diagram_type_ is decided which plugin convertor will be used. To plugin is send _diagram_string_. Result plus other data are save to JSON which is send as a response on this servlet. More about how plugin works is on page [[Plugins architecture]].
