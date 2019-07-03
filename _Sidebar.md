@@ -1,6 +1,6 @@
 **[[Home]]**
 
-[[IMiGEr architecture]]
+[[IMiGEr backend architecture]]
 
 **Manuals**
 * [[Build and Deploy manual]]
