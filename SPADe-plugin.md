@@ -28,4 +28,10 @@ Class is used for loading graph from JSON given by input `String`. Thru the load
 Class loads whole configuration from file. Configuration is stored in a file with name `"config.json"`. File is stored in resources folder. Result is class `GraphFilter` which contains whole configuration used for SPADe JSON filtering.
 
 ## `GraphManager`
-After loading phase class contains all data from SPADe JSON. To method `createGraph` is forwarded `JSONConfigLoader`. Method apply all filters from `JSONConfigLoader` to data. Result is stored to class `Graph` which is object representation of RAW JSON.
+Class represents loaded Spade diagram without filtration. Contains information about vertices, edges, archetypes and their attributes, information about what kind of vertex and edge archetypes are in diagram, list of all possible attributes and list of all possible values in attributes. Method createGraph apply filters to data and create instance of class api.Graph which is returned. Information about filtration is added to method via class JSONConfigLoader which is used for loading configuration from configuration file.
+
+## `GraphFilter`
+This class contains information about spade graph filtration. Especially:
+* What kind of vertex archetypes should be in diagram. This information is stored with `VertexArchetypeFilter` class.
+* What kind of edge archetypes should be in diagram. This information is stored with `EdgeArchetypeFilter` class.
+* Information about vertex and edge attribute filters. That means information what values should attributes have to be in graph. This information is stored with `AttributeFilter` class.
