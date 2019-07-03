@@ -13,7 +13,7 @@
 
 **RAW JSON**
 * [[Format description]]
-* [[JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json)
+* [JSON schema](https://github.com/ReliSA/IMiGEr/blob/master/sources/imiger-core/src/main/webapp/imiger-raw-input-schema.json)
 
 **Other**
 * [[Used libraries]]
